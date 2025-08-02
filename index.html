@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <title>Habit Time Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Habit Tracker</h1>
+
+    <div class="timers">
+      <div class="timer-block">
+        <h2>Work Session</h2>
+        <p><strong>Work Time:</strong> <span id="workTimeDisplay">0:00:00</span></p>
+        <button class="big-btn" onclick="toggleWorkTimer()" id="workBtn">Start Work</button>
+      </div>
+      <div class="timer-block">
+        <h2>Reward Session</h2>
+        <p><strong>Reward Time Left:</strong> <span id="rewardTimeLeft">0:00</span></p>
+        <button class="big-btn" onclick="toggleRewardTimer()" id="rewardBtn">Start Reward</button>
+      </div>
+    </div>
+
+    <div class="status">
+      <h3>Rewards Earned (Live)</h3>
+      <p><strong>Earned Minutes:</strong> <span id="earnedMinutes">0</span></p>
+      <p><strong>Earned Hours:</strong> <span id="earnedHours">0.00</span></p>
+      <p><strong>eBay Allowance:</strong> $<span id="ebayDollars">0.00</span></p>
+      <p><strong>Dessert/Snack:</strong> <span id="snackCount">0.00</span></p>
+    </div>
+
+    <div class="spend-section">
+      <h3>Spend Options</h3>
+      <button onclick="spendEbay()">Spend $1 eBay (1 hr)</button>
+      <button onclick="spendSnack()">Spend 1 Snack (2 hr)</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
